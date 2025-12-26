@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Otimização Profissional de PC</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: black;
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Fundo com raios animados */
+        .background {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(circle at top, #300000, #000);
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        .raio {
+            position: absolute;
+            width: 2px;
+            height: 100vh;
+            background: linear-gradient(transparent, red, transparent);
+            animation: raios 2s infinite;
+            opacity: 0.7;
+        }
+
+        .raio:nth-child(1) { left: 20%; animation-delay: 0s; }
+        .raio:nth-child(2) { left: 50%; animation-delay: 0.5s; }
+        .raio:nth-child(3) { left: 80%; animation-delay: 1s; }
+
+        @keyframes raios {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(100%); }
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 3em;
+            color: red;
+            text-shadow: 0 0 15px red;
+        }
+
+        header p {
+            margin-top: 15px;
+            font-size: 1.2em;
+            color: #ddd;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .box {
+            background: rgba(0,0,0,0.7);
+            border: 2px solid red;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 0 20px red;
+        }
+
+        .box h2 {
+            color: red;
+            margin-bottom: 20px;
+        }
+
+        .box ul {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .box ul li {
+            margin: 10px 0;
+        }
+
+        .download-btn {
+            background: red;
+            color: black;
+            padding: 15px 35px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 0 20px red;
+            transition: 0.3s;
+        }
+
+        .download-btn:hover {
+            background: darkred;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .senha {
+            margin-top: 20px;
+            font-size: 1.1em;
+            color: #ff5555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #aaa;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="background">
+    <div class="raio"></div>
+    <div class="raio"></div>
+    <div class="raio"></div>
+</div>
+
+<header>
+    <h1>OTIMIZAÇÃO DE PC</h1>
+    <p>Desempenho máximo • Mais FPS • Menos travamentos</p>
+</header>
+
+<div class="container">
+    <div class="box">
+        <h2>O que você vai receber</h2>
+        <ul>
+            <li>🚀 Otimização completa do Windows</li>
+            <li>🔥 Aumento de FPS em jogos</li>
+            <li>⚡ Redução de input lag</li>
+            <li>🛠️ Ajustes avançados de desempenho</li>
+        </ul>
+
+        <a href="otimizacao-pc.zip" download>
+            <button class="download-btn">
+                BAIXAR DOCUMENTO
+            </button>
+        </a>
+
+        <div class="senha">
+            🔒 Senha do documento: <strong>1</strong>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2025 - Otimização Profissional de PC
+</footer>
+
+</body>
+</html>
